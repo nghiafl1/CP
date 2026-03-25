@@ -41,6 +41,6 @@ int main() {
         }
         res = max(res, dp[t][1] - c*t*t);
     }
-    cout << res;
+    cout << res; 
     return 0;
 }
